@@ -1,0 +1,7 @@
+chest_xray/
+data/
+__pycache__/
+*.pyc
+model.pkl
+venv/
+.env
